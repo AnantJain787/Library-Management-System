@@ -1,0 +1,109 @@
+LIBRARY MANAGEMENT SYSTEM - VIVA QUESTIONS AND ANSWERS
+
+1. What is your project title?
+Library Management System Using Python.
+
+2. What is the objective?
+To manage book records and track issue and return transactions digitally.
+
+3. Which language did you use?
+Python.
+
+4. Why Python?
+It has readable syntax and useful libraries for GUI and database work.
+
+5. What is Tkinter?
+Python's standard GUI library used to create windows, buttons, labels and input fields.
+
+6. What is SQLite?
+A lightweight database that stores data in a local file.
+
+7. What is sqlite3?
+The Python module used to connect Python code to SQLite.
+
+8. What is GUI?
+Graphical User Interface; it lets users interact through visual components.
+
+9. What is CRUD?
+Create, Read, Update and Delete.
+
+10. What database file is created?
+library.db.
+
+11. How many tables are used?
+Two: books and issues.
+
+12. What is stored in books?
+ID, title, author, category, total copies and available copies.
+
+13. What is stored in issues?
+Issue ID, book ID, borrower, roll number, issue date, return date and status.
+
+14. What is a primary key?
+A field that uniquely identifies each row in a table.
+
+15. What is a foreign key?
+A field that refers to a key in another table. The issue table's book_id identifies the related book.
+
+16. What happens when a book is issued?
+The system checks availability, saves the issue and decreases available copies by one.
+
+17. What happens when a book is returned?
+The system marks the issue as Returned and increases available copies by one.
+
+18. What if no copies are available?
+The application shows a warning and does not issue the book.
+
+19. What is SQL?
+Structured Query Language, used to manage data in relational databases.
+
+20. What does INSERT do?
+Adds a new row to a table.
+
+21. What does SELECT do?
+Retrieves records from a table.
+
+22. What does UPDATE do?
+Changes existing records.
+
+23. What does DELETE do?
+Removes records.
+
+24. What is a Python function?
+A reusable block of code that performs a specific task.
+
+25. What is exception handling?
+Handling runtime errors using constructs such as try and except.
+
+26. What is Treeview?
+A Tkinter ttk widget that displays data in rows and columns.
+
+27. What is StringVar?
+A Tkinter variable that can be linked to a widget.
+
+28. What does mainloop() do?
+Keeps the GUI active and processes user events.
+
+29. Difference between total and available copies?
+Total is the number of copies owned; available is the number not currently issued.
+
+30. Why is Book ID generated automatically?
+To give each book record a unique identifier.
+
+31. What is input validation?
+Checking user-entered data before processing or saving it.
+
+32. Does data remain after closing the app?
+Yes. It is saved in library.db.
+
+33. What is the purpose of search?
+To find book or issue records quickly.
+
+34. Difference between DELETE and UPDATE?
+DELETE removes a record; UPDATE changes an existing record.
+
+35. What did you learn?
+Python programming, Tkinter GUI, SQLite connectivity, SQL queries, CRUD operations, validation and testing.
+
+PROJECT INTRODUCTION FOR VIVA
+Good morning. My project title is Library Management System Using Python. The main objective is to manage library book records and track book issue and return activities. I used Python for application logic, Tkinter for the graphical user interface and SQLite for database management. The application allows users to add, search, update and delete book records. It also records book issue and return transactions and updates available-copy counts automatically. Through this project, I learned GUI development, database connectivity and CRUD operations.
